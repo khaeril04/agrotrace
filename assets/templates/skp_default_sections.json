@@ -1,0 +1,108 @@
+{
+  "cover_title": [
+    "LAPORAN KINERJA BULANAN",
+    "PELAKSANAAN KEGIATAN SASARAN KINERJA PEGAWAI (SKP)",
+    "LAYANAN IT DAN PELAKSANAAN PENGELOLAAN ANGGARAN"
+  ],
+  "cover_author": "Muh Khardiman Khaeril\nNIP. 19961201 202505 1 003\nFungsional Pranata Komputer Ahli Pertama",
+  "cover_institution": "BALAI BESAR PENERAPAN MODERNISASI PERTANIAN GORONTALO \nBADAN PERAKITAN DAN MODERNISASI PERTANIAN\nKEMENTERIAN PERTANIAN\n2026",
+  "kata_pengantar": [
+    "Dengan penuh rasa syukur kehadirat Allah SWT atas rahmat dan karunia-Nya yang melimpah, penulis memanjatkan puji syukur sehingga penyusunan laporan bulan Oktober Tahun 2026 ini dapat terselesaikan dengan baik. Laporan ini disusun dalam kerangka implementasi kegiatan pranata komputer yang bersifat sistematis dan terukur, yang berfungsi sebagai instrumen evaluasi kinerja sekaligus pedoman dalam memastikan konsistensi pencapaian target pada Tahun 2026.",
+    "Secara garis besar, laporan ini mendokumentasikan upaya optimalisasi teknologi informasi untuk mendukung operasional dan layanan Kantor BRMP Gorontalo. Isinya merangkum capaian kinerja, kegiatan yang telah dilaksanakan, serta evaluasi yang menjadi bahan perencanaan tindak lanjut strategis.",
+    "Pada bagian ini, pernyataan penghargaan dan ucapan terima kasih disampaikan kepada Yang Terhormat Kepala BRMP Gorontalo, beserta seluruh pihak yang telah memberikan dukungan sumber daya dan fasilitas selama pelaksanaan kegiatan dan proses penyusunan laporan bulan Desember ini. Penulis menyadari sepenuhnya bahwa hasil karya ini masih memiliki berbagai keterbatasan. Oleh karena itu, saran dan kritik yang bersifat konstruktif dari para pembaca sangat dinantikan guna meningkatkan kualitas penyajian laporan-laporan pada periode berikutnya."
+  ],
+  "kata_pengantar_tanggal": "Gorontalo, 03 Oktober 2026",
+  "tanda_tangan": [
+    "Muh. Khardiman Khaeril, S.Kom",
+    "NIP. 199601201 202505 1 003"
+  ],
+  "daftar_isi": [
+    "KATA PENGANTAR\tii",
+    "DAFTAR ISI\tiii",
+    "1.\tPENDAHULUAN\t1",
+    "1.1.\tLatar Belakang\t1",
+    "1.2.\tTujuan\t2",
+    "2.\tMETODE RUANG LINGKUP PELAKSANAAN KEGIATAN\t3",
+    "2.1.\tRuang Lingkup Kegiatan\t3",
+    "2.1.1.\tLayanan IT\t3",
+    "2.1.2.\tPelaksanaan Pengelolaan Anggaran\t3",
+    "2.2.\tSasaran\t3",
+    "2.3.\tWaktu dan Tempat\t3",
+    "3.\tPELAKSANAAN KEGIATAN\t4",
+    "Pelaksanaan Pengelolaan Anggaran\t5",
+    "4.\tPENUTUP\t8"
+  ],
+  "latar_belakang": [
+    "Pembentukan Balai Penerapan Modernisasi Pertanian (BRMP) Gorontalo memiliki dasar hukum yang jelas dan kuat. Lembaga ini dibentuk berdasarkan amanat Peraturan Presiden Nomor 192 Tahun 2024 tentang Kementerian Pertanian, yang kemudian dijelaskan lebih lanjut melalui Peraturan Menteri Pertanian Nomor 02 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertanian. Dengan statusnya sebagai Unit Pelaksana Teknis (UPT) di bawah Badan Perakitan dan Modernisasi Pertanian, kehadirannya semakin diperkuat oleh Peraturan Menteri Pertanian Nomor 10 Tahun 2025 tentang Struktur Organisasi dan Tata Kerja Unit Pelaksana Teknis (UPT) lingkup BRMP.",
+    "Dalam struktur organisasi, BRMP Gorontalo berada di bawah binaan Balai Besar Pengembangan dan Penerapan Modernisasi Pertanian. Sesuai dengan Peraturan Menteri Pertanian Nomor 10 Tahun 2025, tugas utama BRMP Gorontalo adalah melaksanakan pendampingan, penerapan, dan penyebarluasan berbagai instrumen serta standar di bidang pertanian. Ciri utama dari pelaksanaan tugas ini adalah pendekatan yang spesifik lokasi, yang disesuaikan dengan kondisi dan potensi khas wilayah Provinsi Gorontalo.",
+    "Dalam mendukung modernisasi pertanian, peran Pranata Komputer di lingkungan Badan Perakitan dan Modernisasi Pertanian (BRMP) sangatlah penting. Pesatnya perkembangan teknologi informasi dan komunikasi menjadikan kontribusi profesi ini sebagai penopang utama operasional Kementerian Pertanian. Peran strategis mereka terwujud dalam bentuk dukungan teknis yang memastikan semua operasional dapat berjalan dengan efisien dan efektif, sehingga turut mendukung tercapainya tujuan strategis sektor pertanian.",
+    "Sumbangan langsung Pranata Komputer tidak hanya pada dukungan operasional harian, tetapi juga bersifat strategis untuk memacu pertumbuhan dan pengembangan sektor pertanian yang berkelanjutan. Kehadiran mereka menjadi pendorong dalam mewujudkan berbagai tujuan kebijakan nasional di bidang pangan dan pertanian. Dengan keahlian dalam merancang dan menerapkan solusi teknologi, mereka memberikan dampak nyata terhadap peningkatan produktivitas dan inovasi di sektor pertanian.",
+    "Ke depannya, arti penting peran Pranata Komputer diperkirakan akan semakin bertambah. Perkembangan dan percepatan teknologi informasi yang terus berlanjut menuntut adanya kemampuan berinovasi secara berkelanjutan. Karena itu, posisi mereka akan menjadi semakin pusat dan vital dalam merancang, mengembangkan, serta melaksanakan berbagai terobosan inovasi teknologi yang mendukung transformasi digital sektor pertanian Indonesia."
+  ],
+  "tujuan_intro": "Tujuan penyusunan Laporan Bulan Oktober Tahun 2026 adalah sebagai berikut:",
+  "tujuan_items": [
+    "Sebagai bahan evaluasi terhadap pelaksanaan kegiatan Pranata Komputer untuk setiap tahapan dan periode waktu yang telah ditetapkan di BRMP Gorontalo.",
+    "Sebagai dokumen akuntabilitas dalam pelaksanaan pelaporan kegiatan bulanan Pranata Komputer sepanjang Tahun Anggaran 2026."
+  ],
+  "ruang_it_intro": [
+    "Berdasarkan Peraturan Menteri PAN RB Nomor 25 Tahun 2021 tentang Jabatan Fungsional Pranata Komputer Ahli dan Angka Kreditnya, ruang lingkup tugas Pranata Komputer di Kementerian Pertanian dirancang untuk mengakselerasi transformasi digital sektor pertanian.",
+    "Berikut adalah ruang lingkupnya:"
+  ],
+  "ruang_it_items": [
+    "Sistem Informasi dan Multimedia",
+    "Infrastruktur TI",
+    "Tata Kelola dan Tata Laksana TI"
+  ],
+  "ruang_anggaran": "Ruang Lingkup meliputi pelaksanaan tugas pokok sebagai Penyusun Laporan. Tugas dan Tanggungjawab Penyusun Laporan meliputi Penyusunan Laporan Keuangan Balai Besar Penerapan Modernisasi Pertanian (BRMP) Gorontalo. Laporan Keuangan disusun dan disajikan sesuai dengan Peraturan Pemerintah Nomor 71 Tahun 2010 tentang Standar Akuntansi Pemerintahan (SAP) dan berdasarkan kaidah-kaidah pengelolaan keuangan yang sehat di lingkungan pemerintahan. Laporan Keuangan ini meliputi : Laporan Pajak, Laporan Monitoring Pengajuan Dana, Laporan PUMK.",
+  "sasaran": [
+    "Sebagai Pranata Komputer dalam Tim Keuangan Balai Besar Penerapan Modernisasi Pertanian Gorontalo, sasaran kinerja saya tahun 2026 berfokus pada pemberian dukungan teknologi informasi yang optimal untuk menunjang pengelolaan anggaran dan penyusunan Laporan Keuangan yang akuntabel, transparan, serta berkualitas."
+  ],
+  "waktu": [
+    "Pelaksanaan keseluruhan rangkaian kegiatan Pranata Komputer dijadwalkan berlangsung selama bulan Oktober 2026"
+  ],
+  "tempat": [
+    "Tempat pelaksanaan kegiatan yaitu di wilayah Gorontalo meliputi Kantor BRMP Gorontalo dan di Kantor Pelayanan seperti KPPN dan DJP."
+  ],
+  "bab3_intro": "Laporan bulanan pelaksanaan kegiatan pranata komputer Tahun 2026 ini disusun sebagai bentuk pertanggungjawaban atas lingkup kerja yang telah ditetapkan. Pelaksanaan kegiatan selaras dengan Sasaran Kinerja Pegawai (SKP) Tahun 2026 selama bulan Oktober dengan rincian capaian sebagai berikut:",
+  "anggaran_intro": [
+    "Sehubungan dengan penugasan sebagai Pemegang Uang Muka Kegiatan (PUMK), telah dilaksanakan pengelolaan dan realisasi anggaran terhadap beberapa kegiatan yang menjadi tanggung jawab, dengan tetap berpedoman pada ketentuan pengelolaan keuangan negara yang berlaku serta prinsip tertib administrasi, akuntabilitas, dan transparansi.",
+    "Laporan ini merupakan pemutakhiran (update) atas realisasi anggaran periode sebelumnya, dengan tetap melaporkan ketiga kegiatan secara terpisah sebagaimana diuraikan pada bagian berikut."
+  ],
+  "ringkasan_title": "RINGKASAN REALISASI ANGGARAN",
+  "uraian_title": "URAIAN PELAKSANAAN PER KEGIATAN",
+  "anggaran_heading": "Realisasi Anggaran Kegiatan",
+  "penutup": [
+    "Dengan selesainya penyusunan Laporan Bulan Oktober Tahun 2026 ini, diharapkan capaian sasaran kinerja yang telah diraih dapat menjadi landasan kuat dalam meningkatkan kualitas tata kelola administrasi dan pelayanan. Keberhasilan tersebut diharapkan pula dapat memperluas peran Pranata Komputer, yang tidak hanya berfokus pada aspek teknis semata, tetapi juga berkontribusi secara strategis dalam menjamin akurasi data, efisiensi proses kerja, serta transparansi pengelolaan keuangan di lingkungan Balai Besar Penerapan Modernisasi Pertanian Gorontalo.",
+    "Melalui penerapan sistem yang lebih terintegrasi dan berkesinambungan, besar harapan agar fungsi pengelolaan informasi semakin optimal sehingga mampu mendukung pengambilan keputusan yang tepat, meningkatkan akuntabilitas lembaga, serta memperkuat kepercayaan publik terhadap kinerja Balai Besar Penerapan Modernisasi Pertanian Gorontalo secara menyeluruh."
+  ],
+  "template_table": [
+    [
+      "No",
+      "Kegiatan",
+      "Realisasi Sebelumnya",
+      "Realisasi Terbaru",
+      "Status"
+    ],
+    [
+      "1",
+      "Kegiatan 1.A - Pelaksanaan Produksi Benih Sumber Kelapa Dalam Spesifik Lokasi (20.000 Pohon)",
+      "71,21%",
+      "92,38%",
+      "Berjalan"
+    ],
+    [
+      "2",
+      "Kegiatan 1.B - Persiapan Produksi Benih Sumber Kelapa Dalam Spesifik Lokasi (20.000 Pohon)",
+      "100%",
+      "100%",
+      "Selesai"
+    ],
+    [
+      "3",
+      "Kegiatan Layanan Keuangan",
+      "50,15%",
+      "50,15%",
+      "Berjalan"
+    ]
+  ]
+}

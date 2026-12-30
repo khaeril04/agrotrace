@@ -1,0 +1,8 @@
+-- =====================================================================
+-- SIPAGU kini memakai SATU database `dbtrace` bersama AgroTrace.
+-- Skema + data lengkap (user, user_roles, kegiatan, rab_item, pengajuan,
+-- pengajuan_item, pengajuan_riwayat, realisasi_fisik, surat, logsurat):
+--     D:\laragon\www\agrotrace\dbtrace.sql
+-- Migrasi dari dua database lama (sipagu + dbtrace) ke satu database:
+--     D:\laragon\www\agrotrace\db_merge_sipagu_ke_dbtrace.sql
+-- =====================================================================

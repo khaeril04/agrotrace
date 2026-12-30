@@ -1,0 +1,391 @@
+/* Reset dan Base Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #2c3e50;
+    text-align: center;
+}
+
+/* Kontrol Tabel */
+.table-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.search-box {
+    flex: 1;
+    min-width: 100px;
+}
+
+.search-box input {
+    width: 400px;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+.table-options {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.table-options label {
+    white-space: nowrap;
+}
+
+.table-options select {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+/* Tabel Responsif dengan Layout Fleksibel */
+.data-tables {
+    overflow-x: auto;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: white;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: auto; /* Layout otomatis - fleksibel */
+}
+
+/* HEADER DAN SEL TABEL - FLEKSIBEL */
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    vertical-align: top;
+    
+    /* Text wrapping optimal */
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    hyphens: auto;
+    line-height: 1.4;
+}
+
+/* Header styling */
+th {
+    background-color: #f8f9fa;
+    font-weight: 600;
+    position: sticky;
+    top: 0;
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+    border-bottom: 2px solid #dee2e6;
+}
+
+/* KOLOM DENG UKURAN SESUAI KONTEN */
+/* Kolom No - sangat sempit */
+.col-no {
+    width: 1%; /* Minimum width */
+    white-space: nowrap;
+    text-align: center;
+}
+
+/* Kolom NIP - sedang, sesuai konten angka */
+.col-nip {
+    width: auto;
+    min-width: 120px;
+    max-width: 200px;
+    white-space: nowrap;
+}
+
+/* Kolom Name - fleksibel menyesuaikan nama */
+.col-name {
+    width: auto;
+    min-width: 150px;
+    max-width: 250px;
+}
+
+/* Kolom Kegelstan - paling fleksibel, bisa expand */
+.col-kegelstan {
+    width: auto;
+    min-width: 200px;
+    /* Tidak ada max-width agar bisa mengembang sesuai konten */
+}
+
+/* Kolom Aksi - fixed kecil */
+.col-aksi {
+    width: 1%; /* Minimum width */
+    white-space: nowrap;
+    text-align: center;
+}
+
+/* Konten sel - wrapping dengan batasan */
+td {
+    white-space: normal;
+    word-break: break-word;
+}
+
+/* Efek hover dan sorting */
+th:hover {
+    background-color: #e9ecef;
+}
+
+th::after {
+    content: ' ↕';
+    font-size: 12px;
+    color: #6c757d;
+}
+
+th.asc::after {
+    content: ' ↑';
+    color: #007bff;
+}
+
+th.desc::after {
+    content: ' ↓';
+    color: #007bff;
+}
+
+tbody tr:hover {
+    background-color: #f5f5f5;
+}
+
+/* Tombol Aksi */
+.btn-aksi {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 6px 10px;
+    margin: 2px;
+    border: 1px solid #ddd;
+    background: white;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: all 0.2s;
+    white-space: nowrap;
+}
+
+.btn-aksi:hover {
+    background-color: #f8f9fa;
+    border-color: #007bff;
+}
+
+.btn-edit {
+    color: #007bff;
+}
+
+.btn-delete {
+    color: #dc3545;
+}
+
+/* Checkbox styling untuk aksi */
+.aksi-checkbox {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.aksi-checkbox label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+/* Status atau badge khusus */
+.badge {
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 9px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Pagination */
+.pagination-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.pagination-info {
+    color: #6c757d;
+    white-space: nowrap;
+}
+
+.pagination {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+.pagination button {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    background-color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s;
+    white-space: nowrap;
+}
+
+.pagination button:hover:not(:disabled) {
+    background-color: #e9ecef;
+}
+
+.pagination button.active {
+    background-color: #007bff;
+    color: white;
+    border-color: #007bff;
+}
+
+.pagination button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Responsif untuk perangkat kecil */
+@media (max-width: 1024px) {
+    /* Di tablet, berikan sedikit lebih banyak ruang untuk kolom penting */
+    .col-kegelstan {
+        min-width: 250px;
+    }
+    
+    .col-name {
+        min-width: 180px;
+        max-width: 220px;
+    }
+}
+
+@media (max-width: 768px) {
+    .table-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .search-box {
+        min-width: auto;
+    }
+    
+    .pagination-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .pagination {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    /* Penyesuaian mobile - lebih compact */
+    th, td {
+        padding: 8px 10px;
+        font-size: 11px;
+    }
+    
+    /* Di mobile, semua kolom menjadi fleksibel */
+    .col-no, .col-nip, .col-name, .col-kegelstan, .col-aksi {
+        width: auto;
+        min-width: 80px;
+        max-width: none;
+    }
+    
+    .col-no {
+        width: 1%;
+    }
+    
+    .col-aksi {
+        width: 1%;
+    }
+    
+    /* Sembunyikan kolom non-esensial jika perlu */
+    .hide-on-mobile {
+        display: none;
+    }
+    
+    .aksi-checkbox {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+    
+    .container {
+        padding: 15px;
+    }
+    
+    th, td {
+        padding: 6px 8px;
+        font-size: 11px;
+    }
+    
+    .btn-aksi {
+        padding: 4px 8px;
+        font-size: 10px;
+    }
+}
+
+/* Utility classes untuk kontrol teks */
+.text-truncate {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.text-wrap {
+    white-space: normal;
+    word-wrap: break-word;
+}
+
+.text-nowrap {
+    white-space: nowrap;
+}
+
+/* Untuk konten sangat panjang di kolom Kegelstan */
+.long-text {
+    max-height: 100px;
+    overflow-y: auto;
+}
+
+.long-text::-webkit-scrollbar {
+    width: 4px;
+}
+
+.long-text::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 2px;
+}
+
+.long-text::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 2px;
+}

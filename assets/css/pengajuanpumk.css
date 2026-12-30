@@ -1,0 +1,113 @@
+/* Status Badge - ukuran sedang */
+.status-badge {
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* SPJ Badge - ukuran sedang */
+.badge-spj {
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* Tombol download SPJ di tabel - ukuran kecil */
+.btn-download-spj {
+    padding: 3px 8px;
+    font-size: 12px;
+    border-radius: 3px;
+    font-weight: 500;
+}
+.btn-download-spj {
+    padding: 8px 15px;
+    font-size: 13px;
+    border-radius: 4px;
+}
+
+/* PERBESAR BADGE UNTUK "BELUM TERLAPOR" */
+.badge-spj {
+    padding: 8px 12px;
+    font-size: 13px;
+    font-weight: 500;
+    border-radius: 4px;
+}
+        /* Tambahan untuk preview file */
+        .file-preview {
+            padding: 10px;
+            background-color: #f8f9fa;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        .file-preview a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        .file-preview a:hover {
+            text-decoration: underline;
+        }
+
+        .remove-file {
+            color: #dc3545;
+            cursor: pointer;
+            margin-left: 10px;
+        }
+
+        .remove-file:hover {
+            color: #c82333;
+        }
+
+        /* Tambahan untuk preview file */
+        .file-preview {
+            padding: 10px;
+            background-color: #f8f9fa;
+            border-radius: 5px;
+            margin-top: 10px;
+            border-left: 4px solid #007bff;
+        }
+
+        .file-preview a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        .file-preview a:hover {
+            text-decoration: underline;
+        }
+
+        .file-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 5px;
+        }
+
+        .file-actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        .remove-file {
+            color: #dc3545;
+            cursor: pointer;
+        }
+
+        .remove-file:hover {
+            color: #c82333;
+        }
+
+        .file-note {
+            font-size: 12px;
+            color: #6c757d;
+            font-style: italic;
+        }
+
+        .current-file {
+            background-color: #f8f9fa;
+            padding: 8px;
+            border-radius: 4px;
+            margin-top: 5px;
+            border: 1px solid #dee2e6;
+        }

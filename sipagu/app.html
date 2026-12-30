@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123B27">
+  <meta name="description" content="SIPAGU — sistem rekap pengajuan, pencairan, dan sisa anggaran kegiatan berbasis RAB.">
+  <title>SIPAGU — Rekap Anggaran & Pengajuan</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='14' fill='%23123B27'/%3E%3Cpath d='M24 37V21' stroke='%23E7EFCF' stroke-width='2.8' stroke-linecap='round'/%3E%3Cpath d='M24 27c-7.5-.6-12-4.4-12.5-11.8 7 .4 11.8 4.2 12.5 11.8Z' fill='%23C6DB8A'/%3E%3Cpath d='M24 22c.6-7.2 5.2-11 12.5-11.5-.4 7.3-5 11.2-12.5 11.5Z' fill='%23D7A24A'/%3E%3Cpath d='M17 38h14' stroke='%23E7EFCF' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preload" href="assets/fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261228-31">
+</head>
+<body>
+  <button type="button" id="skipLink" class="skip-link">Lewati ke konten utama</button>
+
+  <div id="app" class="app-shell">
+    <aside id="sidebar" class="sidebar" aria-label="Navigasi utama"></aside>
+    <div class="app-main">
+      <header id="topbar" class="topbar"></header>
+      <main id="mainContent" class="page" tabindex="-1"></main>
+    </div>
+    <div id="navOverlay" class="nav-overlay" data-action="close-mobile-nav" aria-hidden="true"></div>
+  </div>
+
+  <div id="printHeader" class="print-header" aria-hidden="true">
+    <div class="print-header__brand">
+      <span class="print-header__mark">S</span>
+      <div>
+        <strong>SIPAGU</strong>
+        <span>Sistem Rekapitulasi Pengajuan &amp; Anggaran</span>
+      </div>
+    </div>
+    <div class="print-header__meta">
+      <strong>Laporan Keuangan Anggaran</strong>
+      <span>Tahun Anggaran <span id="printYear">2026</span> · Dicetak <span id="printDate"></span></span>
+    </div>
+  </div>
+
+  <div id="modalRoot" class="modal-root"></div>
+  <div id="toastRoot" class="toast-root" aria-live="polite" aria-atomic="false"></div>
+  <div id="bootScreen" class="boot-screen" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">Aplikasi SIPAGU membutuhkan JavaScript. Aktifkan JavaScript di browser Anda untuk melanjutkan.</div>
+  </noscript>
+
+  <script src="assets/js/core.js?v=20261228-27"></script>
+  <script src="assets/js/views.js?v=20261228-34"></script>
+  <script src="assets/js/api.js?v=20261228-27"></script>
+  <script src="assets/js/ui.js?v=20261228-27"></script>
+  <script src="assets/js/forms-kegiatan.js?v=20261228-33"></script>
+  <script src="assets/js/forms-pengajuan.js?v=20261228-27"></script>
+  <script src="assets/js/forms-pengajuan-bind.js?v=20261228-27"></script>
+  <script src="assets/js/forms-realiasi.js?v=20261228-27"></script>
+  <script src="assets/js/forms-users.js?v=20261228-27"></script>
+  <script src="assets/js/app.js?v=20261228-29"></script>
+</body>
+</html>

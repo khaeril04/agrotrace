@@ -1,0 +1,20 @@
+# SIPAGU — pastikan aset aplikasi selalu diperiksa ulang agar pembaruan menu/JS langsung terlihat.
+Options -Indexes
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|css|js)$">
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+    Header set Pragma "no-cache"
+    Header set Expires "0"
+  </FilesMatch>
+</IfModule>
+
+# Aplikasi hanya dilayani melalui gerbang index.php (kontrol peran Administrator & PUMK).
+<Files "app.html">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</Files>

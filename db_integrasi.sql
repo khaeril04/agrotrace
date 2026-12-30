@@ -1,0 +1,7 @@
+-- =====================================================================
+-- BERKAS USANG (jangan dijalankan).
+-- Integrasi kini memakai SATU database `dbtrace`:
+--   - Impor database baru  : dbtrace.sql
+--   - Migrasi 2 DB -> 1 DB : db_merge_sipagu_ke_dbtrace.sql
+-- Lihat README_INTEGRASI.md.
+-- =====================================================================
